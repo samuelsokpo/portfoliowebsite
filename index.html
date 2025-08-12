@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Samuel Sunny | Video Editor</title>
+  <style>
+    /* ===== Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212; /* Deep grayish black */
+      color: #d0d0d0; /* Gray-white text */
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      background: linear-gradient(180deg, #1c1c1c, #121212);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 2rem;
+      color: #b0b0b0;
+    }
+
+    .hero .btn-group {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .btn {
+      background-color: #2a2a2a;
+      color: #d0d0d0;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #3a3a3a;
+    }
+
+    /* ===== Section Headers ===== */
+    section {
+      padding: 3rem 1.5rem;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    /* ===== Carousel ===== */
+    .carousel {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .carousel-item {
+      background-color: #1c1c1c;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .carousel-item:hover {
+      transform: scale(1.03);
+    }
+
+    .carousel-item iframe,
+    .carousel-item img {
+      width: 100%;
+      display: block;
+    }
+
+    /* ===== Testimonials ===== */
+    .testimonials {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .testimonial {
+      background-color: #1c1c1c;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .testimonial p {
+      font-style: italic;
+      color: #b0b0b0;
+    }
+
+    .testimonial h4 {
+      margin-top: 0.5rem;
+      font-weight: normal;
+      color: #888;
+    }
+
+    /* ===== View All Jobs ===== */
+    .view-all {
+      text-align: center;
+      margin-top: 2rem;
+    }
+
+    .view-all a {
+      background-color: #2a2a2a;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      display: inline-block;
+    }
+
+    .view-all a:hover {
+      background-color: #3a3a3a;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      background-color: #1c1c1c;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <h1>Samuel Sunny</h1>
+    <p>Minimalist video editor passionate about telling compelling stories through clean, modern visuals and cinematic cuts.</p>
+    <div class="btn-group">
+      <a href="#recent-jobs" class="btn">Recent Jobs</a>
+      <a href="https://wa.me/2348160048290" target="_blank" class="btn">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- ===== Recent Jobs Carousel ===== -->
+  <section id="recent-jobs">
+    <h2>Recent Jobs</h2>
+    <div class="carousel">
+      <!-- Example items, replace href/src with your links -->
+      <a class="carousel-item" href="https://youtu.be/dQw4w9WgXcQ" target="_blank">
+        <img src="thumbnail1.jpg" alt="Job 1">
+      </a>
+      <a class="carousel-item" href="https://youtu.be/dQw4w9WgXcQ" target="_blank">
+        <img src="thumbnail2.jpg" alt="Job 2">
+      </a>
+      <a class="carousel-item" href="https://youtu.be/dQw4w9WgXcQ" target="_blank">
+        <img src="thumbnail3.jpg" alt="Job 3">
+      </a>
+      <!-- Add more items as needed -->
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <p>"Samuel transformed our raw footage into a captivating brand story. Highly recommended!"</p>
+        <h4>- Client Name</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Professional, creative, and always on time. The best video editor I've worked with."</p>
+        <h4>- Client Name</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== View All Jobs ===== -->
+  <section id="all-jobs">
+    <h2>View All Jobs</h2>
+    <div class="view-all">
+      <a href="https://drive.google.com/drive/folders/YOUR_FOLDER_ID" target="_blank">Go to My Portfolio</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Samuel Sunny. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
